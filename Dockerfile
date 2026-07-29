@@ -8,6 +8,6 @@ RUN pwd
 RUN ls -la
 RUN find /app
 
-RUN javac HelloWorld.java
+RUN javac src/Main.java
 
-CMD ["java", "HelloWorld"]
+CMD ["java","-cp","src","Main"]
