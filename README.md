@@ -27,6 +27,7 @@ docker run --rm java-project:v2
 ## Output
 
 ```
+text
 Hello Docker!
 ```
 
